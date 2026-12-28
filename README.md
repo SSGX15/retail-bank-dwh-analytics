@@ -31,4 +31,7 @@ End-to-end аналитический проект для розничного �
 **Запрос для создания виттрин.sql** — SQL-скрипт создания аналитических витрин;
 **Прототип методики расчета.xlsx** — Excel-прототип формул и сверки данных;
 **Отчет.pbix** — дашборд в Power BI Desktop.
-
+* `etl_pipeline.py` — ETL-скрипт генерации, очистки и загрузки данных в PostgreSQL.
+* `create_marts.sql` — SQL-скрипты создания аналитических витрин.
+* `risk_methodology_prototype.xlsx` — Excel-прототип согласования формул и сверки данных.
+* `bank_analytics_dashboard.pbix` — файл дашборда Power BI Desktop.
